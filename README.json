@@ -24,7 +24,7 @@
                 "open_issues": 0,
                 "owner": "open-spaced-repetition",
                 "repo": "py-fsrs",
-                "stars": 541,
+                "stars": 542,
                 "topics": [
                   "flashcard",
                   "fsrs",
@@ -156,7 +156,7 @@
                     "open_issues": 3,
                     "owner": "open-spaced-repetition",
                     "repo": "ts-fsrs",
-                    "stars": 896,
+                    "stars": 897,
                     "topics": [
                       "fsrs",
                       "open-spaced-repetition",
@@ -203,11 +203,11 @@
                 "id": 679353662,
                 "language": "Rust",
                 "license": "BSD-3-Clause",
-                "last_commit": "2026-11-23T21:33:31Z",
-                "open_issues": 9,
+                "last_commit": "2026-11-30T21:33:07Z",
+                "open_issues": 5,
                 "owner": "open-spaced-repetition",
                 "repo": "fsrs-rs",
-                "stars": 468,
+                "stars": 471,
                 "topics": [
                   "fsrs",
                   "machine-learning",
@@ -265,7 +265,7 @@
                 "open_issues": 3,
                 "owner": "open-spaced-repetition",
                 "repo": "ts-fsrs",
-                "stars": 896,
+                "stars": 897,
                 "topics": [
                   "fsrs",
                   "open-spaced-repetition",
@@ -742,11 +742,11 @@
                     "id": 271210496,
                     "language": "Rust",
                     "license": "MPL-2.0",
-                    "last_commit": "2026-11-25T20:58:46Z",
-                    "open_issues": 314,
+                    "last_commit": "2026-11-30T16:18:53Z",
+                    "open_issues": 313,
                     "owner": "mozilla",
                     "repo": "uniffi-rs",
-                    "stars": 5175,
+                    "stars": 5179,
                     "topics": [
                       "ffi-layer",
                       "rust-crate"
@@ -805,7 +805,7 @@
                     "open_issues": 3,
                     "owner": "open-spaced-repetition",
                     "repo": "ts-fsrs",
-                    "stars": 896,
+                    "stars": 897,
                     "topics": [
                       "fsrs",
                       "open-spaced-repetition",
@@ -836,11 +836,11 @@
                     "id": 1310644055,
                     "language": "TypeScript",
                     "license": "AGPL-3.0",
-                    "last_commit": "2026-11-29T09:25:39Z",
+                    "last_commit": "2026-11-30T17:28:47Z",
                     "open_issues": 2,
                     "owner": "Zibhelina",
                     "repo": "etude",
-                    "stars": 34,
+                    "stars": 32,
                     "topics": [
                       "anki",
                       "flashcards",
@@ -867,7 +867,7 @@
                     "open_issues": 3,
                     "owner": "open-spaced-repetition",
                     "repo": "ts-fsrs",
-                    "stars": 896,
+                    "stars": 897,
                     "topics": [
                       "fsrs",
                       "open-spaced-repetition",
@@ -934,7 +934,7 @@
                     "open_issues": 3,
                     "owner": "open-spaced-repetition",
                     "repo": "ts-fsrs",
-                    "stars": 896,
+                    "stars": 897,
                     "topics": [
                       "fsrs",
                       "open-spaced-repetition",
@@ -969,7 +969,7 @@
                     "open_issues": 0,
                     "owner": "open-spaced-repetition",
                     "repo": "py-fsrs",
-                    "stars": 541,
+                    "stars": 542,
                     "topics": [
                       "flashcard",
                       "fsrs",
@@ -1001,7 +1001,7 @@
                     "open_issues": 3,
                     "owner": "open-spaced-repetition",
                     "repo": "ts-fsrs",
-                    "stars": 896,
+                    "stars": 897,
                     "topics": [
                       "fsrs",
                       "open-spaced-repetition",
@@ -1032,11 +1032,11 @@
                     "id": 679353662,
                     "language": "Rust",
                     "license": "BSD-3-Clause",
-                    "last_commit": "2026-11-23T21:33:31Z",
-                    "open_issues": 9,
+                    "last_commit": "2026-11-30T21:33:07Z",
+                    "open_issues": 5,
                     "owner": "open-spaced-repetition",
                     "repo": "fsrs-rs",
-                    "stars": 468,
+                    "stars": 471,
                     "topics": [
                       "fsrs",
                       "machine-learning",
@@ -1056,8 +1056,8 @@
                 "id": 1068530013,
                 "language": "Rust",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-29T18:36:39Z",
-                "open_issues": 22,
+                "last_commit": "2026-11-30T23:18:00Z",
+                "open_issues": 20,
                 "owner": "yurvon-screamo",
                 "repo": "origa",
                 "stars": 20,
@@ -1104,7 +1104,7 @@
                     "open_issues": 3,
                     "owner": "open-spaced-repetition",
                     "repo": "ts-fsrs",
-                    "stars": 896,
+                    "stars": 897,
                     "topics": [
                       "fsrs",
                       "open-spaced-repetition",
@@ -1139,7 +1139,7 @@
                     "open_issues": 3,
                     "owner": "open-spaced-repetition",
                     "repo": "ts-fsrs",
-                    "stars": 896,
+                    "stars": 897,
                     "topics": [
                       "fsrs",
                       "open-spaced-repetition",
@@ -1170,11 +1170,11 @@
                     "id": 967738751,
                     "language": "TypeScript",
                     "license": "GPL-3.0",
-                    "last_commit": "2026-11-28T22:45:44Z",
-                    "open_issues": 56,
+                    "last_commit": "2026-11-30T19:34:56Z",
+                    "open_issues": 58,
                     "owner": "mengxi-ream",
                     "repo": "read-frog",
-                    "stars": 10580,
+                    "stars": 10587,
                     "topics": [
                       "anki",
                       "bilingual-subtitles",
@@ -1216,7 +1216,7 @@
                     "open_issues": 3,
                     "owner": "open-spaced-repetition",
                     "repo": "ts-fsrs",
-                    "stars": 896,
+                    "stars": 897,
                     "topics": [
                       "fsrs",
                       "open-spaced-repetition",
@@ -1292,6 +1292,77 @@
               "description": "StudyDaily is a flashcard app for iPhone, iPad, Mac, Android, Windows and the web, built around FSRS-6. It imports Anki and files with scheduling state, FSRS memory (stability and difficulty), deck presets, review history and media, so imported cards keep their due dates instead of resetting to new, and exports back to , or CSV. A published round-trip test moves a deck built with Anki 26.9.3 into StudyDaily and back, and compares every card and review log entry. Study, import and export work offline without an account; optional Premium adds sync between devices.",
               "node_type": "group",
               "title": "StudyDaily"
+            },
+            {
+              "children": [
+                {
+                  "node_type": "item",
+                  "title": "FSRS-7 through ts-fsrs",
+                  "description": "6.0 (), starting from the default 34-parameter vector.",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "ts-fsrs is a versatile package written in TypeScript that supports ES modules, CommonJS, and UMD. ",
+                    "homepage": "https://open-spaced-repetition.github.io/ts-fsrs/",
+                    "id": 609765386,
+                    "language": "TypeScript",
+                    "license": "MIT",
+                    "last_commit": "2026-11-27T03:54:12Z",
+                    "open_issues": 3,
+                    "owner": "open-spaced-repetition",
+                    "repo": "ts-fsrs",
+                    "stars": 897,
+                    "topics": [
+                      "fsrs",
+                      "open-spaced-repetition",
+                      "osr",
+                      "spaced-repetition-algorithm",
+                      "srs-framework",
+                      "typescript"
+                    ]
+                  },
+                  "first_seen": "2026-08-28T21:12:30.581Z"
+                }
+              ],
+              "description": "Terramentor is a free, open-source (AGPL-3.0) AI tutor for Windows, macOS and Linux, also reachable from a phone's browser. The model you connect (a local one through Ollama, or a hosted one under your own key) writes a course, its flashcards included, from a goal or from your own PDFs, notes, web pages and YouTube videos; the app plans the course to your deadline and asks you to prove each topic in a mastery check. There is no account: the library is a local SQLite file. Anki decks can be imported and exported.",
+              "node_type": "item",
+              "repo_info": {
+                "archived": false,
+                "description": "An open-source AI tutor. Learn complex subjects from scratch, from a goal or your own PDFs, Word files, web pages and YouTube videos: the model you connect writes the course, Terramentor plans it to your deadline, asks you to prove each topic and schedules reviews with FSRS-7. Desktop app for Windows, macOS and Linux, open from your phone too.",
+                "homepage": "https://valeriikozhevets.com/projects/terramentor/",
+                "id": 1374592883,
+                "language": "JavaScript",
+                "license": "AGPL-3.0",
+                "last_commit": "2026-11-30T23:02:45Z",
+                "open_issues": 15,
+                "owner": "ValeraZSD",
+                "repo": "terramentor",
+                "stars": 8,
+                "topics": [
+                  "ai-tutor",
+                  "anki",
+                  "bayesian-knowledge-tracing",
+                  "curriculum",
+                  "education",
+                  "flashcards",
+                  "fsrs",
+                  "learning",
+                  "llm",
+                  "local-first",
+                  "mastery-learning",
+                  "ollama",
+                  "openrouter",
+                  "pdf",
+                  "pwa",
+                  "self-hosted",
+                  "spaced-repetition",
+                  "srs",
+                  "study-planner",
+                  "youtube"
+                ]
+              },
+              "title": "Terramentor",
+              "first_seen": "2026-11-30T23:24:08.414Z"
             }
           ],
           "description": null,
@@ -1300,6 +1371,41 @@
         },
         {
           "children": [
+            {
+              "children": [
+                {
+                  "node_type": "item",
+                  "title": "Uses FSRS-6 via ts-fsrs",
+                  "description": "5.4.2 with the 21 default parameters and no per-user optimizer.",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "ts-fsrs is a versatile package written in TypeScript that supports ES modules, CommonJS, and UMD. ",
+                    "homepage": "https://open-spaced-repetition.github.io/ts-fsrs/",
+                    "id": 609765386,
+                    "language": "TypeScript",
+                    "license": "MIT",
+                    "last_commit": "2026-11-27T03:54:12Z",
+                    "open_issues": 3,
+                    "owner": "open-spaced-repetition",
+                    "repo": "ts-fsrs",
+                    "stars": 897,
+                    "topics": [
+                      "fsrs",
+                      "open-spaced-repetition",
+                      "osr",
+                      "spaced-repetition-algorithm",
+                      "srs-framework",
+                      "typescript"
+                    ]
+                  },
+                  "first_seen": "2026-08-28T21:12:30.581Z"
+                }
+              ],
+              "description": "Conspecto is a web study and note-taking app that turns PDFs, YouTube videos and EPUB books into structured study notes and learning paths, or lets you write notes directly with equations, drawings and interactive figures. Notes are split into the individual ideas (\"points\") they teach and reviewed with generated questions; you can also create inline flashcards from any passage. Manual flashcards and FSRS flashcard review are free with 10 AI credits (\"Books\") per month; optional Scholar and Laureate plans add 300 and 800 monthly credits.",
+              "node_type": "group",
+              "title": "Conspecto"
+            },
             {
               "children": [
                 {
@@ -1318,7 +1424,7 @@
                     "open_issues": 0,
                     "owner": "open-spaced-repetition",
                     "repo": "py-fsrs",
-                    "stars": 541,
+                    "stars": 542,
                     "topics": [
                       "flashcard",
                       "fsrs",
@@ -1350,7 +1456,7 @@
                     "open_issues": 0,
                     "owner": "open-spaced-repetition",
                     "repo": "py-fsrs",
-                    "stars": 541,
+                    "stars": 542,
                     "topics": [
                       "flashcard",
                       "fsrs",
@@ -1369,11 +1475,11 @@
                 "id": 1462613229,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-29T16:07:58Z",
+                "last_commit": "2026-11-30T17:09:11Z",
                 "open_issues": 3,
                 "owner": "alenissacsam-2",
                 "repo": "keepfold",
-                "stars": 2,
+                "stars": 4,
                 "topics": [
                   "ai-memory",
                   "claude",
@@ -1493,7 +1599,7 @@
                     "id": 1126132370,
                     "language": "TypeScript",
                     "license": "MIT",
-                    "last_commit": "2026-11-23T05:33:00Z",
+                    "last_commit": "2026-11-30T05:33:01Z",
                     "open_issues": 2,
                     "owner": "pieralukasz",
                     "repo": "true-recall",
@@ -1575,11 +1681,11 @@
                 "id": 291438522,
                 "language": "TypeScript",
                 "license": "AGPL-3.0",
-                "last_commit": "2026-11-29T16:25:37Z",
-                "open_issues": 4,
+                "last_commit": "2026-11-30T11:32:56Z",
+                "open_issues": 15,
                 "owner": "siyuan-note",
                 "repo": "siyuan",
-                "stars": 47452,
+                "stars": 47477,
                 "topics": [
                   "agentic-ai",
                   "ai-agent",
@@ -1609,7 +1715,7 @@
                 "language": "JavaScript",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-29T08:06:56Z",
-                "open_issues": 1168,
+                "open_issues": 1169,
                 "owner": "TiddlyWiki",
                 "repo": "TiddlyWiki5",
                 "stars": 8721,
@@ -1681,7 +1787,7 @@
                     "open_issues": 0,
                     "owner": "open-spaced-repetition",
                     "repo": "py-fsrs",
-                    "stars": 541,
+                    "stars": 542,
                     "topics": [
                       "flashcard",
                       "fsrs",
@@ -1706,11 +1812,11 @@
                 "id": 1019204023,
                 "language": "TypeScript",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-29T14:00:13Z",
-                "open_issues": 13,
+                "last_commit": "2026-11-30T19:16:47Z",
+                "open_issues": 5,
                 "owner": "campfirium",
                 "repo": "foliole",
-                "stars": 157,
+                "stars": 158,
                 "topics": [
                   "fsrs",
                   "incremental-reading",
@@ -1750,7 +1856,7 @@
                     "open_issues": 3,
                     "owner": "open-spaced-repetition",
                     "repo": "ts-fsrs",
-                    "stars": 896,
+                    "stars": 897,
                     "topics": [
                       "fsrs",
                       "open-spaced-repetition",
@@ -1785,7 +1891,7 @@
                     "open_issues": 3,
                     "owner": "open-spaced-repetition",
                     "repo": "ts-fsrs",
-                    "stars": 896,
+                    "stars": 897,
                     "topics": [
                       "fsrs",
                       "open-spaced-repetition",
@@ -1834,6 +1940,69 @@
               "children": [
                 {
                   "node_type": "item",
+                  "title": "Uses py-fsrs",
+                  "description": "6.3.2 with 90% desired retention.",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "Python Package for FSRS Spaced Repetition",
+                    "homepage": "https://pypi.org/project/fsrs",
+                    "id": 571532439,
+                    "language": "Python",
+                    "license": "MIT",
+                    "last_commit": "2026-11-29T02:55:11Z",
+                    "open_issues": 0,
+                    "owner": "open-spaced-repetition",
+                    "repo": "py-fsrs",
+                    "stars": 542,
+                    "topics": [
+                      "flashcard",
+                      "fsrs",
+                      "spaced-repetition"
+                    ]
+                  },
+                  "first_seen": "2026-08-28T21:12:30.581Z"
+                }
+              ],
+              "description": "Calculus Daily is a free, open-source (MIT), offline practice app for derivatives, integrals, partial derivatives and ODEs. Every card is a parametric exercise family, so each review is a new variant; answers are checked symbolically with SymPy and graded from facts (correct or not, hints used, time, confidence) instead of self-assessment.",
+              "node_type": "item",
+              "repo_info": {
+                "archived": false,
+                "description": "Daily calculus practice that runs offline: FSRS spaced repetition, answers checked with SymPy (symbolic + random sampling), mistake diagnosis, graded hints and a KaTeX window. 172 parametric exercise cards on derivatives, integrals, partial derivatives and ODEs. Python 3.13.",
+                "homepage": null,
+                "id": 1437726719,
+                "language": "Python",
+                "license": "MIT",
+                "last_commit": "2026-11-28T16:32:17Z",
+                "open_issues": 0,
+                "owner": "RicardoeeE",
+                "repo": "calculus-daily",
+                "stars": 0,
+                "topics": [
+                  "calculus",
+                  "computer-algebra",
+                  "differential-equations",
+                  "education",
+                  "engineering-students",
+                  "fsrs",
+                  "katex",
+                  "learning",
+                  "mathematics",
+                  "offline-first",
+                  "python",
+                  "pywebview",
+                  "spaced-repetition",
+                  "study-tool",
+                  "sympy"
+                ]
+              },
+              "title": "Calculus Daily",
+              "first_seen": "2026-11-30T23:24:08.414Z"
+            },
+            {
+              "children": [
+                {
+                  "node_type": "item",
                   "title": "Schedules reviews on the device with ts-fsrs",
                   "description": "5.2.3 (FSRS-6), so reviews work offline. Desired retention is 90% by default and can be set from 70% to 99% per deck; fuzz is on.",
                   "children": [],
@@ -1848,7 +2017,7 @@
                     "open_issues": 3,
                     "owner": "open-spaced-repetition",
                     "repo": "ts-fsrs",
-                    "stars": 896,
+                    "stars": 897,
                     "topics": [
                       "fsrs",
                       "open-spaced-repetition",
@@ -1876,7 +2045,7 @@
                     "open_issues": 0,
                     "owner": "open-spaced-repetition",
                     "repo": "py-fsrs",
-                    "stars": 541,
+                    "stars": 542,
                     "topics": [
                       "flashcard",
                       "fsrs",
@@ -1908,7 +2077,7 @@
                     "open_issues": 3,
                     "owner": "open-spaced-repetition",
                     "repo": "ts-fsrs",
-                    "stars": 896,
+                    "stars": 897,
                     "topics": [
                       "fsrs",
                       "open-spaced-repetition",
@@ -1943,7 +2112,7 @@
                     "open_issues": 3,
                     "owner": "open-spaced-repetition",
                     "repo": "ts-fsrs",
-                    "stars": 896,
+                    "stars": 897,
                     "topics": [
                       "fsrs",
                       "open-spaced-repetition",
@@ -1999,7 +2168,7 @@
                     "open_issues": 0,
                     "owner": "open-spaced-repetition",
                     "repo": "py-fsrs",
-                    "stars": 541,
+                    "stars": 542,
                     "topics": [
                       "flashcard",
                       "fsrs",
@@ -2031,7 +2200,7 @@
                     "open_issues": 3,
                     "owner": "open-spaced-repetition",
                     "repo": "ts-fsrs",
-                    "stars": 896,
+                    "stars": 897,
                     "topics": [
                       "fsrs",
                       "open-spaced-repetition",
@@ -2056,7 +2225,7 @@
                     "language": "TypeScript",
                     "license": "MIT",
                     "last_commit": "2026-11-19T04:35:15Z",
-                    "open_issues": 4,
+                    "open_issues": 1,
                     "owner": "leoon-hu",
                     "repo": "jiaci",
                     "stars": 8,
@@ -2103,7 +2272,7 @@
                     "open_issues": 3,
                     "owner": "open-spaced-repetition",
                     "repo": "ts-fsrs",
-                    "stars": 896,
+                    "stars": 897,
                     "topics": [
                       "fsrs",
                       "open-spaced-repetition",
@@ -2165,7 +2334,7 @@
                     "open_issues": 0,
                     "owner": "open-spaced-repetition",
                     "repo": "py-fsrs",
-                    "stars": 541,
+                    "stars": 542,
                     "topics": [
                       "flashcard",
                       "fsrs",
@@ -2197,7 +2366,7 @@
                     "open_issues": 3,
                     "owner": "open-spaced-repetition",
                     "repo": "ts-fsrs",
-                    "stars": 896,
+                    "stars": 897,
                     "topics": [
                       "fsrs",
                       "open-spaced-repetition",
@@ -2232,7 +2401,7 @@
                     "open_issues": 3,
                     "owner": "open-spaced-repetition",
                     "repo": "ts-fsrs",
-                    "stars": 896,
+                    "stars": 897,
                     "topics": [
                       "fsrs",
                       "open-spaced-repetition",
@@ -2253,6 +2422,39 @@
               "children": [
                 {
                   "node_type": "item",
+                  "title": "Uses go-fsrs",
+                  "description": "v4 with the default FSRS-6 parameters, 90% desired retention and short-term scheduling enabled.",
+                  "children": [],
+                  "repo_info": {
+                    "archived": false,
+                    "description": "Go Module for FSRS",
+                    "homepage": null,
+                    "id": 506068983,
+                    "language": "Go",
+                    "license": "MIT",
+                    "last_commit": "2026-11-26T16:03:20Z",
+                    "open_issues": 10,
+                    "owner": "open-spaced-repetition",
+                    "repo": "go-fsrs",
+                    "stars": 160,
+                    "topics": [
+                      "fsrs",
+                      "go",
+                      "golang",
+                      "spaced-repetition-algorithm"
+                    ]
+                  },
+                  "first_seen": "2026-08-28T21:12:30.581Z"
+                }
+              ],
+              "description": "Mipha is a web app for learning English from real YouTube videos, with human-reviewed subtitles, a translation and explanations in the learner's native language (12 languages). Words saved while watching come back later as practice in their original sentences, and saved explanations as short quizzes.",
+              "node_type": "group",
+              "title": "Mipha"
+            },
+            {
+              "children": [
+                {
+                  "node_type": "item",
                   "title": "Uses its own TypeScript implementation of FSRS-6, with memory-model formulas based on ts-fsrs",
                   "description": "and a parameter optimizer ported from fsrs-rs.",
                   "children": [],
@@ -2267,7 +2469,7 @@
                     "open_issues": 3,
                     "owner": "open-spaced-repetition",
                     "repo": "ts-fsrs",
-                    "stars": 896,
+                    "stars": 897,
                     "topics": [
                       "fsrs",
                       "open-spaced-repetition",
@@ -2302,7 +2504,7 @@
                     "open_issues": 3,
                     "owner": "open-spaced-repetition",
                     "repo": "ts-fsrs",
-                    "stars": 896,
+                    "stars": 897,
                     "topics": [
                       "fsrs",
                       "open-spaced-repetition",
@@ -2337,7 +2539,7 @@
                     "open_issues": 3,
                     "owner": "open-spaced-repetition",
                     "repo": "ts-fsrs",
-                    "stars": 896,
+                    "stars": 897,
                     "topics": [
                       "fsrs",
                       "open-spaced-repetition",
@@ -2372,7 +2574,7 @@
                     "open_issues": 3,
                     "owner": "open-spaced-repetition",
                     "repo": "ts-fsrs",
-                    "stars": 896,
+                    "stars": 897,
                     "topics": [
                       "fsrs",
                       "open-spaced-repetition",
@@ -2407,7 +2609,7 @@
                     "open_issues": 3,
                     "owner": "open-spaced-repetition",
                     "repo": "ts-fsrs",
-                    "stars": 896,
+                    "stars": 897,
                     "topics": [
                       "fsrs",
                       "open-spaced-repetition",
@@ -2442,7 +2644,7 @@
                     "open_issues": 3,
                     "owner": "open-spaced-repetition",
                     "repo": "ts-fsrs",
-                    "stars": 896,
+                    "stars": 897,
                     "topics": [
                       "fsrs",
                       "open-spaced-repetition",
@@ -2511,7 +2713,7 @@
                     "open_issues": 18,
                     "owner": "open-spaced-repetition",
                     "repo": "srs-benchmark",
-                    "stars": 305,
+                    "stars": 306,
                     "topics": [
                       "benchmark",
                       "deep-learning",
@@ -2654,7 +2856,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T18:41:41.402Z",
+    "last_updated": "2026-11-30T23:24:08.414Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome FSRS implementations, papers and resources",
@@ -2662,11 +2864,11 @@
       "id": 853732915,
       "language": null,
       "license": "CC0-1.0",
-      "last_commit": "2026-11-27T03:50:46Z",
-      "open_issues": 12,
+      "last_commit": "2026-11-30T02:57:28Z",
+      "open_issues": 6,
       "owner": "open-spaced-repetition",
       "repo": "awesome-fsrs",
-      "stars": 788,
+      "stars": 789,
       "topics": [
         "awesome-list",
         "fsrs",
@@ -2677,7 +2879,7 @@
         "spaced-repetition-scheduler"
       ]
     },
-    "original_repository_sha": "0f3fad7fe4ff6b0b22c9d830cdaa93de9ae9ae69",
+    "original_repository_sha": "9e55e8eae171c46ce32802a76ede8ecd8760f423",
     "enhanced_repository": "enhansome/enhansome-fsrs",
     "enhanced_repository_description": null,
     "title": "Awesome FSRS with stars"
